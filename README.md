@@ -6,19 +6,11 @@ A subscribable calendar of AI usage limit resets. Each event title names the pro
 
 ## Subscribe
 
-Pick a language and copy the URL for your calendar app. Both URL styles point to the same file; only the prefix differs.
+Copy the URL for your calendar app. Both URL styles point to the same file; only the prefix differs.
 
 ### Apple Calendar (iPhone, iPad, Mac)
 
 Use the `webcal://` URL. Opening it in Safari brings up the subscription prompt; you can also paste it when adding a subscription calendar in the Calendar app.
-
-简体中文
-
-```
-webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/zh-CN.ics
-```
-
-English
 
 ```
 webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/en.ics
@@ -27,14 +19,6 @@ webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/en.ics
 ### Google Calendar
 
 Use the `https://` URL. In Google Calendar on a computer, click **+** next to **Other calendars**, choose **From URL**, paste the URL, and click **Add calendar**.
-
-简体中文
-
-```
-https://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/zh-CN.ics
-```
-
-English
 
 ```
 https://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/en.ics
