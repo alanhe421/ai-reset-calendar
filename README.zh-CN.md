@@ -6,12 +6,41 @@
 
 ## 订阅
 
-| 语言 | 订阅地址 |
-|---|---|
-| 简体中文 | `webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/zh-CN.ics` |
-| English | `webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/en.ics` |
+选择一种语言，按你用的日历应用复制对应地址。两种地址指向同一个文件，只是开头不同。
 
-在 Google 日历中，选择「通过网址添加」，并将地址开头的 `webcal://` 换成 `https://`。
+### 苹果日历（iPhone、iPad、Mac）
+
+使用 `webcal://` 开头的地址。在 Safari 中打开会弹出订阅窗口，也可以在日历应用里「添加订阅日历」时粘贴。
+
+简体中文
+
+```
+webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/zh-CN.ics
+```
+
+English
+
+```
+webcal://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/en.ics
+```
+
+### Google 日历
+
+使用 `https://` 开头的地址。在电脑上打开 Google 日历，点「其他日历」旁的 **+**，选择「通过网址添加」，粘贴地址后点「添加日历」。
+
+简体中文
+
+```
+https://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/zh-CN.ics
+```
+
+English
+
+```
+https://raw.githubusercontent.com/alanhe421/ai-reset-calendar/main/en.ics
+```
+
+### 显示与刷新
 
 事件按你日历的时区显示，不设置通知。新的重置多久能看到，还取决于日历应用刷新订阅的频率。
 
