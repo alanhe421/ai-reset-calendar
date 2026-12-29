@@ -896,4 +896,16 @@ DESCRIPTION;LANGUAGE=en:Limits are replenished automatically.\nSource: http
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:gpt-2137685978311720999-en@ai-reset-calendar.alanhe421
+DTSTAMP:20261229T001735Z
+DTSTART:20261229T000000Z
+DTEND:20261229T003000Z
+SUMMARY;LANGUAGE=en:GPT (Codex) scheduled usage limit reset
+DESCRIPTION;LANGUAGE=en:Announced\, not yet confirmed.\nLimits are replenis
+ hed automatically.\nSource: https://x.com/thsottiaux/status/21376859783117
+ 20999
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
